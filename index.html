@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="./logo.jpeg" type="image/x-icon">
+  <!-- SEO Meta Tags -->
+  <title>Muhammad Kabir Adam | AI Workflow Engineer & API Integration Specialist</title>
+  <meta name="description" content="Muhammad Kabir Adam - AI Workflow Engineer specializing in API integration, automation, and full-stack development. Building LLM-powered systems and scalable backend workflows. Available for remote work.">
+  <meta name="keywords" content="AI Workflow Engineer, API Integration Specialist, Automation Developer, LLM Integration, Prompt Engineering, PHP Developer, Node.js Developer, Remote Engineer, Nigeria Developer, Workflow Automation">
+  <meta name="author" content="Muhammad Kabir Adam">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+  <meta name="revisit-after" content="7 days">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Muhammad Kabir Adam | AI Workflow Engineer & API Integration Specialist">
+  <meta property="og:description" content="I design and build AI-powered workflows, automate business processes, and integrate APIs to create scalable systems.">
+  <meta property="og:image" content="https://www.facebook.com/share/17a73Z1MZr/picture?type=large">
+  <meta property="og:url" content="https://qafamstech.com.ng/">
+  <meta property="og:site_name" content="Muhammad Kabir Adam Portfolio">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Muhammad Kabir Adam | AI Workflow Engineer">
+  <meta name="twitter:description" content="AI Workflow & Full-Stack Developer building scalable automation and LLM-powered systems.">
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://muhammadkabiradam.dev">
+  
+  <!-- Bootstrap 5 + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <!-- Google Fonts: Inter + Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- AOS (Animate on Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+  <style>
+    :root {
+      --bg-dark: #0b0e14;
+      --surface-dark: #141a24;
+      --surface-elevated: #1e2632;
+      --text-primary: #ffffff;
+      --text-secondary: #b0b9c6;
+      --accent-green: #2dd4bf;      /* teal-400 */
+      --accent-gold: #fbbf24;       /* amber-400 */
+      --accent-purple: #a78bfa;     /* violet-400 for AI theme */
+      --border-light: rgba(255, 255, 255, 0.06);
+      --card-bg: rgba(20, 26, 36, 0.8);
+      --gradient-bg: radial-gradient(circle at 10% 20%, rgba(167, 139, 250, 0.05) 0%, transparent 40%);
+      --whatsapp-green: #25D366;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5, h6, .navbar-brand, .btn, .badge, .fw-display {
+      font-family: 'Outfit', sans-serif;
+      letter-spacing: -0.01em;
+    }
+
+    .text-accent-green { color: var(--accent-green) !important; }
+    .text-accent-gold { color: var(--accent-gold) !important; }
+    .text-accent-purple { color: var(--accent-purple) !important; }
+    .bg-accent-green { background-color: var(--accent-green); }
+    .bg-accent-gold { background-color: var(--accent-gold); }
+    .border-soft { border-color: var(--border-light) !important; }
+
+    /* Navbar */
+    .navbar {
+      background-color: rgba(11, 14, 20, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-light);
+      transition: all 0.2s;
+    }
+
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 1.6rem;
+      letter-spacing: -0.02em;
+    }
+    .navbar-nav .nav-link {
+      font-weight: 500;
+      color: var(--text-secondary);
+      margin: 0 0.3rem;
+      transition: color 0.15s;
+    }
+    .navbar-nav .nav-link:hover, .navbar-nav .nav-link.active {
+      color: var(--accent-purple);
+    }
+
+    /* Buttons */
+    .btn-primary {
+      background: linear-gradient(145deg, #1e293b, #111827);
+      border: 1px solid #2d3a4f;
+      color: white;
+      font-weight: 600;
+      padding: 0.75rem 1.8rem;
+      border-radius: 60px;
+      box-shadow: 0 8px 14px rgba(0,0,0,0.3);
+      transition: all 0.2s;
+    }
+    .btn-primary:hover {
+      background: #1e2b3c;
+      border-color: var(--accent-purple);
+      color: var(--accent-purple);
+      box-shadow: 0 12px 20px -8px rgba(167,139,250,0.25);
+      transform: translateY(-2px);
+    }
+    .btn-outline-accent {
+      border: 1.5px solid var(--accent-purple);
+      color: var(--accent-purple);
+      background: transparent;
+      font-weight: 600;
+      padding: 0.7rem 1.8rem;
+      border-radius: 60px;
+      transition: 0.2s;
+    }
+    .btn-outline-accent:hover {
+      background: var(--accent-purple);
+      color: #0b0e14;
+      border-color: var(--accent-purple);
+    }
+    .btn-gold {
+      background: var(--accent-gold);
+      color: #0b0e14;
+      font-weight: 700;
+      border: none;
+      padding: 0.75rem 2rem;
+      border-radius: 60px;
+      box-shadow: 0 8px 18px rgba(251,191,36,0.2);
+    }
+    .btn-gold:hover {
+      background: #fcd34d;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 22px rgba(251,191,36,0.3);
+    }
+
+    /* Hero */
+    .hero-availability {
+      background: rgba(167, 139, 250, 0.1);
+      border-radius: 40px;
+      padding: 6px 16px;
+      font-size: 0.9rem;
+      border: 1px solid rgba(167, 139, 250, 0.3);
+      backdrop-filter: blur(4px);
+    }
+
+    .hero-section {
+      padding: 10rem 0 6rem;
+      background: var(--gradient-bg);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    /* Section titles */
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 2.5rem;
+      position: relative;
+      display: inline-block;
+    }
+    .section-title:after {
+      content: '';
+      position: absolute;
+      bottom: -12px;
+      left: 0;
+      width: 60%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-purple), transparent);
+      border-radius: 4px;
+    }
+
+    /* Tech stack grid */
+    .tech-badge {
+      background: var(--surface-dark);
+      border: 1px solid var(--border-light);
+      border-radius: 40px;
+      padding: 0.6rem 1.2rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: all 0.2s;
+    }
+    .tech-badge i {
+      color: var(--accent-purple);
+      margin-right: 6px;
+    }
+    .tech-badge:hover {
+      border-color: var(--accent-purple);
+      color: white;
+      background: var(--surface-elevated);
+      transform: scale(1.02);
+    }
+
+    /* Cards */
+    .exp-card, .project-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid var(--border-light);
+      border-radius: 28px;
+      padding: 2rem 1.8rem;
+      height: 100%;
+      transition: all 0.25s;
+      box-shadow: 0 20px 35px -8px rgba(0,0,0,0.4);
+    }
+    .project-card {
+      padding: 1.8rem;
+    }
+    .exp-card:hover, .project-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(167,139,250,0.5);
+      box-shadow: 0 28px 40px -12px rgba(0,0,0,0.6);
+    }
+
+    .company-badge {
+      font-weight: 600;
+      color: var(--accent-gold);
+      letter-spacing: 0.01em;
+    }
+
+    .skill-progress {
+      height: 6px;
+      background: #2a3442;
+      border-radius: 10px;
+      margin-top: 8px;
+    }
+    .skill-progress .progress-bar {
+      background: linear-gradient(90deg, var(--accent-purple), #c4b5fd);
+      border-radius: 10px;
+    }
+
+    .form-control, .form-control:focus {
+      background: var(--surface-dark);
+      border: 1.5px solid var(--border-light);
+      border-radius: 20px;
+      padding: 0.9rem 1.2rem;
+      color: white;
+      box-shadow: none;
+    }
+    .form-control:focus {
+      border-color: var(--accent-purple);
+      background: #1b2533;
+    }
+
+    .footer {
+      border-top: 1px solid var(--border-light);
+      background: #090c11;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 60px;
+      height: 60px;
+      background-color: var(--whatsapp-green);
+      color: white;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      border: 2px solid rgba(255, 255, 255, 0.2);
+      animation: pulse-whatsapp 2s infinite;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+      box-shadow: 0 12px 30px rgba(37, 211, 102, 0.5);
+      color: white;
+    }
+
+    @keyframes pulse-whatsapp {
+      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+      70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+
+    .whatsapp-tooltip {
+      position: absolute;
+      right: 75px;
+      background: white;
+      color: #075e54;
+      padding: 8px 15px;
+      border-radius: 25px;
+      font-size: 14px;
+      font-weight: 600;
+      white-space: nowrap;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .whatsapp-float:hover .whatsapp-tooltip {
+      opacity: 1;
+      visibility: visible;
+      right: 70px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-section { padding: 7rem 0 4rem; }
+      .section-title { font-size: 2rem; }
+      .whatsapp-float {
+        bottom: 20px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+        font-size: 25px;
+      }
+      .whatsapp-tooltip { display: none; }
+    }
+
+    .btn-cv {
+      background: linear-gradient(145deg, #1e293b, #111827);
+      border: 1.5px solid var(--accent-gold);
+      color: var(--accent-gold);
+      font-weight: 600;
+      padding: 0.75rem 1.8rem;
+      border-radius: 60px;
+      transition: all 0.2s;
+    }
+    .btn-cv:hover {
+      background: var(--accent-gold);
+      color: #0b0e14;
+      border-color: var(--accent-gold);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(251,191,36,0.3);
+    }
+    
+    .ai-workflow-step {
+      background: rgba(167, 139, 250, 0.08);
+      border-left: 4px solid var(--accent-purple);
+      border-radius: 12px;
+      padding: 1rem;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body class="position-relative" data-bs-spy="scroll" data-bs-target="#navbar" data-bs-root-margin="0px 0px -40%">
+
+<!-- Sticky Navbar -->
+<nav id="navbar" class="navbar navbar-expand-lg fixed-top py-3">
+  <div class="container">
+    <a class="navbar-brand text-white" href="#home">MKA<span class="text-accent-purple">.</span></a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 30 30\'%3E%3Cpath stroke=\'rgba(167, 139, 250, 0.9)\' stroke-linecap=\'round\' stroke-miterlimit=\'10\' stroke-width=\'2\' d=\'M4 7h22M4 15h22M4 23h22\'/%3E%3C/svg%3E');"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#expertise">AI Expertise</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+          <a href="#" class="btn btn-outline-accent btn-sm px-4 py-2" onclick="downloadCV(); return false;"><i class="bi bi-download me-1"></i> CV</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero-section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7" data-aos="fade-up" data-aos-duration="800">
+        <div class="d-flex flex-wrap gap-2 mb-4">
+          <span class="hero-availability"><i class="bi bi-geo-alt-fill me-1 text-accent-purple"></i>Nigeria · Open to Remote</span>
+          <span class="hero-availability bg-accent-purple bg-opacity-10 border-purple"><i class="bi bi-circle-fill me-1" style="font-size: 0.6rem; color: #a78bfa;"></i>Available for Work</span>
+        </div>
+        
+        <h1 class="display-3 fw-bold mb-3" style="line-height: 1.2;">
+          Muhammad Kabir <span class="text-accent-purple">Adam</span>
+        </h1>
+        
+        <h2 class="h1 fw-bold mb-4" style="color: #e2e8f0;">
+          AI Workflow Engineer <span class="text-accent-gold">|</span> API Integration & Automation Specialist
+        </h2>
+        
+        <p class="lead mb-4 text-secondary" style="font-size: 1.3rem; max-width: 90%;">
+          I design and build AI-powered workflows, automate business processes, and integrate APIs to create scalable systems.
+        </p>
+        
+        <div class="d-flex flex-wrap gap-3 mt-5">
+          <a href="#projects" class="btn btn-primary btn-lg"><i class="bi bi-code-square me-2"></i>View My Work</a>
+          <a href="#contact" class="btn btn-gold btn-lg"><i class="bi bi-chat-dots me-2"></i>Hire Me</a>
+          <button onclick="downloadCV()" class="btn btn-cv btn-lg"><i class="bi bi-file-earmark-pdf me-2"></i>Download CV</button>
+        </div>
+        
+        <div class="mt-4 text-secondary">
+          <i class="bi bi-cpu me-2"></i> LLM APIs · Prompt Engineering · Workflow Automation
+        </div>
+      </div>
+      <div class="col-lg-5 text-center" data-aos="zoom-in" data-aos-delay="200">
+        <div class="p-3 rounded-4" style="background: radial-gradient(circle at 30% 30%, rgba(167,139,250,0.12), transparent 80%);">
+          <div class="display-1 fw-bold text-accent-purple">AI</div>
+          <div class="h3 text-white-50">Workflow · Automation</div>
+          <div class="mt-3 d-flex justify-content-center gap-3">
+            <span class="badge bg-dark px-3 py-2 fs-6">LLM APIs</span>
+            <span class="badge bg-dark px-3 py-2 fs-6">Node.js</span>
+            <span class="badge bg-dark px-3 py-2 fs-6">PHP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT ME + TECH STACK (grid) -->
+<section id="about" class="py-5">
+  <div class="container py-4">
+    <div class="row g-5">
+      <div class="col-lg-5" data-aos="fade-right">
+        <h2 class="section-title">About Me</h2>
+        <div class="pe-lg-4">
+          <p class="fs-5 fw-light text-white-50">AI Workflow & Full-Stack Developer with 3+ years of experience building scalable systems.</p>
+          <p>I specialize in API integrations, workflow automation, and backend system design, with growing expertise in LLM-powered applications, prompt engineering, and AI-driven automation pipelines. I have built real-world systems including School Management, EMR, and LIMS platforms.</p>
+          <p>My focus is on designing structured workflows, multi-step logic systems, and data processing pipelines to deliver reliable and scalable solutions. I am actively learning and building with OpenAI API, n8n, and advanced automation tools.</p>
+          <div class="mt-4">
+            <span class="badge bg-accent-purple bg-opacity-15 text-accent-purple border border-accent-purple px-3 py-2 me-2 mb-2">📍 Abuja, Nigeria</span>
+            <span class="badge bg-dark px-3 py-2">Remote · AI-focused</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <h3 class="h4 mb-4 fw-semibold"><i class="bi bi-stack me-2 text-accent-purple"></i>Tech Stack & Expertise</h3>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="bg-surface p-4 rounded-4 h-100 border-soft" style="background: var(--surface-dark);">
+              <h4 class="h5 text-accent-gold mb-3"><i class="bi bi-robot me-2"></i>AI & Automation</h4>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-badge"><i class="bi bi-chat-square-text"></i>LLM APIs (OpenAI)</span>
+                <span class="tech-badge"><i class="bi bi-pencil-square"></i>Prompt Engineering</span>
+                <span class="tech-badge"><i class="bi bi-diagram-3"></i>Workflow Automation</span>
+                <span class="tech-badge"><i class="bi bi-arrow-repeat"></i>Multi-step Pipelines</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="bg-surface p-4 rounded-4 h-100 border-soft" style="background: var(--surface-dark);">
+              <h4 class="h5 text-accent-gold mb-3"><i class="bi bi-server me-2"></i>Backend & API</h4>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-badge"><i class="bi bi-filetype-php"></i>PHP (Core, MySQLi)</span>
+                <span class="tech-badge"><i class="bi bi-node-plus"></i>Node.js (Basic)</span>
+                <span class="tech-badge"><i class="bi bi-hdd-network"></i>REST APIs</span>
+                <span class="tech-badge"><i class="bi bi-database"></i>MySQL</span>
+              </div>
+              <div class="mt-4">
+                <div class="d-flex justify-content-between"><span>API Integration</span><span>95%</span></div>
+                <div class="skill-progress"><div class="progress-bar" style="width:95%"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="bg-surface p-4 rounded-4 border-soft" style="background: var(--surface-dark);">
+              <h4 class="h5 text-accent-gold mb-3"><i class="bi bi-tools"></i> Tools & Workflow</h4>
+              <div class="d-flex flex-wrap gap-3">
+                <span class="tech-badge"><i class="bi bi-git"></i>Git</span>
+                <span class="tech-badge"><i class="bi bi-postcard"></i>Postman</span>
+                <span class="tech-badge"><i class="bi bi-webhook"></i>Webhooks</span>
+                <span class="tech-badge"><i class="bi bi-filetype-jsx"></i>React.js</span>
+                <span class="tech-badge"><i class="bi bi-bootstrap"></i>Bootstrap</span>
+                <span class="tech-badge"><i class="bi bi-box-arrow-in-down"></i>n8n (learning)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI WORKFLOW EXPERTISE (NEW SECTION) -->
+<section id="expertise" class="py-5 border-top border-soft">
+  <div class="container py-4">
+    <h2 class="section-title" data-aos="fade-up">AI Workflow Expertise</h2>
+    <div class="row g-4 mt-3">
+      <div class="col-md-6 col-lg-4" data-aos="flip-up">
+        <div class="exp-card text-center">
+          <i class="bi bi-cpu fs-1 text-accent-purple mb-3"></i>
+          <h3 class="h5 fw-bold">LLM API Integration</h3>
+          <p class="text-secondary small">OpenAI, Claude, Gemini integration for intelligent automation.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="100">
+        <div class="exp-card text-center">
+          <i class="bi bi-lightbulb fs-1 text-accent-purple mb-3"></i>
+          <h3 class="h5 fw-bold">Prompt Engineering</h3>
+          <p class="text-secondary small">Optimization, templating, and chaining for reliable outputs.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="200">
+        <div class="exp-card text-center">
+          <i class="bi bi-arrow-repeat fs-1 text-accent-purple mb-3"></i>
+          <h3 class="h5 fw-bold">Workflow Automation</h3>
+          <p class="text-secondary small">Trigger → Process → Output pipelines for business tasks.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Visual Workflow Pipeline -->
+    <div class="mt-5 p-4 rounded-4 border-soft" style="background: var(--surface-dark);" data-aos="fade-up">
+      <h4 class="text-center mb-4 text-accent-purple">Example AI Workflow Pipeline</h4>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <div class="ai-workflow-step"><i class="bi bi-1-circle-fill text-accent-purple me-2"></i>Input (User Data)</div>
+        <div class="ai-workflow-step"><i class="bi bi-2-circle-fill text-accent-purple me-2"></i>Prompt Generation</div>
+        <div class="ai-workflow-step"><i class="bi bi-3-circle-fill text-accent-purple me-2"></i>AI Processing</div>
+        <div class="ai-workflow-step"><i class="bi bi-4-circle-fill text-accent-purple me-2"></i>Output Structuring</div>
+        <div class="ai-workflow-step"><i class="bi bi-5-circle-fill text-accent-purple me-2"></i>Validation</div>
+        <div class="ai-workflow-step"><i class="bi bi-6-circle-fill text-accent-purple me-2"></i>Final Delivery</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROFESSIONAL EXPERIENCE -->
+<section id="experience" class="py-5">
+  <div class="container py-4">
+    <h2 class="section-title" data-aos="fade-up">Professional Experience</h2>
+    <div class="row g-4 mt-3">
+      <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="100">
+        <div class="exp-card">
+          <div class="company-badge mb-3">Senior Software Developer</div>
+          <h3 class="h5 fw-bold">Enjema Integrated Software Services</h3>
+          <p class="text-secondary small mb-3"><i class="bi bi-calendar3 me-1"></i>2023 – 2024</p>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="bi bi-check-lg text-accent-purple me-2"></i>Developed School Management System, improving efficiency by 40%+</li>
+            <li class="mb-2"><i class="bi bi-check-lg text-accent-purple me-2"></i>Built backend systems and integrated APIs for data management</li>
+            <li class="mb-2"><i class="bi bi-check-lg text-accent-purple me-2"></i>Designed structured workflows for fee tracking, reporting, and academic processing</li>
+            <li class="mb-2"><i class="bi bi-check-lg text-accent-purple me-2"></i>Optimized database performance, reducing response time by 30%</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="200">
+        <div class="exp-card">
+          <div class="company-badge mb-3">Senior Software Developer</div>
+          <h3 class="h5 fw-bold">Enjema Integrated Software Services</h3>
+          <p class="text-secondary small mb-3"><i class="bi bi-calendar3 me-1"></i>2023 – 2024</p>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="bi bi-check-lg text-accent-purple me-2"></i>Developed Laboratory Information Management System (LIMS)</li>
+            <li class="mb-2"><i class="bi bi-check-lg text-accent-purple me-2"></i>Designed automated workflows for lab processes and reporting</li>
+            <li class="mb-2"><i class="bi bi-check-lg text-accent-purple me-2"></i>Integrated system modules for improved efficiency and reduced manual errors</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="300">
+        <div class="exp-card">
+          <div class="company-badge mb-3">Junior Developer / Requirements Engineer</div>
+          <h3 class="h5 fw-bold">Rotex Consultant Ltd</h3>
+          <p class="text-secondary small mb-3"><i class="bi bi-calendar3 me-1"></i>2022 – 2023</p>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="bi bi-check-lg text-accent-purple me-2"></i>Contributed to Electronic Medical Record (EMR) system</li>
+            <li class="mb-2"><i class="bi bi-check-lg text-accent-purple me-2"></i>Gathered requirements and structured system workflows</li>
+            <li class="mb-2"><i class="bi bi-check-lg text-accent-purple me-2"></i>Assisted in backend development and system testing</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KEY PROJECTS (UPDATED WITH AI PROJECTS) -->
+<section id="projects" class="py-5">
+  <div class="container py-4">
+    <h2 class="section-title" data-aos="fade-up">Featured Projects</h2>
+    <div class="row g-4 mt-3">
+      <!-- AI Project 1 -->
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in-up">
+        <div class="project-card">
+          <div class="d-flex align-items-center mb-3"><i class="bi bi-robot fs-3 text-accent-purple me-3"></i><h3 class="h5 mb-0">AI Content Automation</h3></div>
+          <p class="small text-secondary">LLM-powered workflow that generates structured blog posts and social media content using prompt optimization and output validation.</p>
+          <div class="mb-2"><span class="badge bg-dark">Node.js</span> <span class="badge bg-dark">OpenAI API</span> <span class="badge bg-dark">REST APIs</span></div>
+          <p class="mt-2 fst-italic text-white-50">Role: AI Workflow Developer</p>
+          <a href="#" class="btn btn-sm btn-outline-accent mt-2"><i class="bi bi-github"></i> View</a>
+        </div>
+      </div>
+      <!-- AI Project 2 -->
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="100">
+        <div class="project-card">
+          <div class="d-flex align-items-center mb-3"><i class="bi bi-diagram-3 fs-3 text-accent-purple me-3"></i><h3 class="h5 mb-0">AI Workflow Engine</h3></div>
+          <p class="small text-secondary">Multi-step AI workflow system that processes user input, applies prompt chaining, and delivers structured outputs using automation logic.</p>
+          <div class="mb-2"><span class="badge bg-dark">PHP</span> <span class="badge bg-dark">Claude API</span> <span class="badge bg-dark">Webhooks</span></div>
+          <p class="mt-2 fst-italic text-white-50">Role: Automation Architect</p>
+          <a href="#" class="btn btn-sm btn-outline-accent mt-2"><i class="bi bi-github"></i> View</a>
+        </div>
+      </div>
+      <!-- AI Project 3 -->
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="200">
+        <div class="project-card">
+          <div class="d-flex align-items-center mb-3"><i class="bi bi-send fs-3 text-accent-purple me-3"></i><h3 class="h5 mb-0">AI Outreach Generator</h3></div>
+          <p class="small text-secondary">System that generates personalized outreach messages using AI, enabling scalable communication and lead engagement.</p>
+          <div class="mb-2"><span class="badge bg-dark">Node.js</span> <span class="badge bg-dark">Gemini API</span></div>
+          <p class="mt-2 fst-italic text-white-50">Role: AI Developer</p>
+          <a href="#" class="btn btn-sm btn-outline-accent mt-2"><i class="bi bi-github"></i> View</a>
+        </div>
+      </div>
+      <!-- Core Project 1 -->
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="250">
+        <div class="project-card">
+          <div class="d-flex align-items-center mb-3"><i class="bi bi-building fs-3 text-accent-green me-3"></i><h3 class="h5 mb-0">School Management System</h3></div>
+          <p class="small text-secondary">Full SaaS platform for managing students, fees, results, and communication with workflow automation.</p>
+          <div class="mb-2"><span class="badge bg-dark">PHP</span> <span class="badge bg-dark">MySQL</span> <span class="badge bg-dark">Bootstrap</span></div>
+          <p class="mt-2 fst-italic text-white-50">Role: Senior Developer / Architect</p>
+          <a href="#" class="btn btn-sm btn-outline-accent mt-2"><i class="bi bi-github"></i> View</a>
+        </div>
+      </div>
+      <!-- Core Project 2 -->
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="300">
+        <div class="project-card">
+          <div class="d-flex align-items-center mb-3"><i class="bi bi-heart-pulse fs-3 text-accent-green me-3"></i><h3 class="h5 mb-0">Electronic Medical Record</h3></div>
+          <p class="small text-secondary">Healthcare system for patient records, appointments, and clinical data management.</p>
+          <div class="mb-2"><span class="badge bg-dark">PHP</span> <span class="badge bg-dark">MySQL</span></div>
+          <p class="mt-2 fst-italic text-white-50">Role: Backend Developer</p>
+          <a href="#" class="btn btn-sm btn-outline-accent mt-2"><i class="bi bi-github"></i> View</a>
+        </div>
+      </div>
+      <!-- Core Project 3 -->
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="350">
+        <div class="project-card">
+          <div class="d-flex align-items-center mb-3"><i class="bi bi-flask fs-3 text-accent-green me-3"></i><h3 class="h5 mb-0">Laboratory Info System</h3></div>
+          <p class="small text-secondary">Hospital lab workflows, sample tracking, and reporting system with automation.</p>
+          <div class="mb-2"><span class="badge bg-dark">PHP</span> <span class="badge bg-dark">REST API</span></div>
+          <p class="mt-2 fst-italic text-white-50">Role: Lead Backend Engineer</p>
+          <a href="#" class="btn btn-sm btn-outline-accent mt-2"><i class="bi bi-github"></i> View</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY HIRE ME -->
+<section class="py-5 border-top border-soft">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6" data-aos="fade-right">
+        <h2 class="h1 fw-bold mb-4">Why hire <span class="text-accent-purple">me?</span></h2>
+        <div class="d-flex flex-column gap-3">
+          <div class="d-flex"><i class="bi bi-check-circle-fill text-accent-purple me-3 fs-4"></i> <span><strong>AI Workflow Specialist</strong> — designing LLM-powered automation pipelines</span></div>
+          <div class="d-flex"><i class="bi bi-check-circle-fill text-accent-purple me-3 fs-4"></i> <span><strong>Real-world systems experience</strong> — School, EMR, LIMS platforms</span></div>
+          <div class="d-flex"><i class="bi bi-check-circle-fill text-accent-purple me-3 fs-4"></i> <span><strong>API integration expertise</strong> with structured, scalable backend design</span></div>
+          <div class="d-flex"><i class="bi bi-check-circle-fill text-accent-purple me-3 fs-4"></i> <span><strong>Prompt engineering & output validation</strong> for reliable AI systems</span></div>
+          <div class="d-flex"><i class="bi bi-check-circle-fill text-accent-purple me-3 fs-4"></i> <span><strong>Fast learner</strong> — actively building with OpenAI API, n8n, and automation tools</span></div>
+        </div>
+        <div class="mt-5">
+          <a href="#contact" class="btn btn-gold btn-lg px-5"><i class="bi bi-briefcase-fill me-2"></i>Hire me for your AI workflow project</a>
+        </div>
+      </div>
+      <div class="col-lg-6 mt-5 mt-lg-0 text-center" data-aos="fade-left">
+        <div class="p-5 rounded-4" style="background: linear-gradient(145deg, #101a24, #0b1119); border:1px solid #2a3a4a">
+          <i class="bi bi-quote display-3 text-accent-purple"></i>
+          <p class="fs-4 fw-light">"Muhammad builds scalable systems and is now bringing AI automation to real-world applications."</p>
+          <div class="mt-3 text-accent-gold">— Senior Tech Lead (collaborator)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="py-5">
+  <div class="container py-4">
+    <h2 class="section-title" data-aos="fade-up">Get in touch</h2>
+    <div class="row g-5">
+      <div class="col-lg-5" data-aos="fade-right">
+        <h3 class="h4 mb-3">Let's discuss your AI workflow, automation, or development project.</h3>
+        <ul class="list-unstyled mt-4">
+          <li class="mb-3"><i class="bi bi-envelope-fill text-accent-purple me-3"></i> <a href="mailto:abuhafeezmkabir@gmail.com" class="text-white text-decoration-none">abuhafeezmkabir@gmail.com</a></li>
+          <li class="mb-3"><i class="bi bi-telephone-fill text-accent-purple me-3"></i> 08164595290 · 07036118854</li>
+          <li class="mb-3"><i class="bi bi-geo-alt-fill text-accent-purple me-3"></i> Abuja, Nigeria (remote)</li>
+        </ul>
+        <div class="mt-5 d-flex gap-3">
+          <a href="https://github.com/abuhafeezmkabir-del/" class="btn btn-outline-light rounded-circle p-3" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/muhammad-kabir-adam-71485425a" class="btn btn-outline-light rounded-circle p-3" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://x.com/MuhammadK7727" class="btn btn-outline-light rounded-circle p-3" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <div class="p-4 rounded-4 border-soft" style="background: var(--surface-dark);">
+          <form onsubmit="event.preventDefault(); alert('📨 Message sent (demo). Muhammad will reply shortly!');">
+            <div class="row g-3">
+              <div class="col-md-6"><input type="text" class="form-control" placeholder="Name" required></div>
+              <div class="col-md-6"><input type="email" class="form-control" placeholder="Email" required></div>
+              <div class="col-12"><textarea class="form-control" rows="4" placeholder="Tell me about your AI workflow or automation needs..."></textarea></div>
+              <div class="col-12"><button type="submit" class="btn btn-primary w-100 py-3">Send Message <i class="bi bi-send ms-2"></i></button></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-4 mb-3 mb-md-0">
+        <span class="fw-bold fs-4">Muhammad Kabir Adam</span>
+        <p class="text-secondary small mt-2">AI Workflow Engineer · API Integration Specialist · Full-Stack Developer</p>
+      </div>
+      <div class="col-md-4 text-md-center mb-3 mb-md-0">
+        <a href="#home" class="text-secondary text-decoration-none me-3">Home</a>
+        <a href="#projects" class="text-secondary text-decoration-none me-3">Projects</a>
+        <a href="#contact" class="text-secondary text-decoration-none">Contact</a>
+      </div>
+      <div class="col-md-4 text-md-end">
+        <small class="text-secondary">© 2025 — Built for AI workflow impact</small>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/2348164595290" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <i class="bi bi-whatsapp"></i>
+  <span class="whatsapp-tooltip">Chat with me on WhatsApp</span>
+</a>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  // Initialize AOS animations
+  AOS.init({ once: true, duration: 700, offset: 80 });
+  
+  // Activate scrollspy
+  const scrollSpy = new bootstrap.ScrollSpy(document.body, { target: '#navbar' });
+  
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const href = this.getAttribute('href');
+      if (href === "#" || href === "") return;
+      const target = document.querySelector(href);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+
+  // CV Download function (updated with AI workflow focus)
+  function downloadCV() {
+    const cvContent = `MUHAMMAD KABIR ADAM - CURRICULUM VITAE
+=====================================
+AI Workflow Engineer | API Integration & Automation Specialist
+Location: Abuja, Nigeria
+Phone: 08164595290 | 07036118854
+Email: abuhafeezmkabir@gmail.com
+GitHub: https://github.com/abuhafeezmkabir-del/
+
+PROFESSIONAL SUMMARY
+-------------------
+AI Workflow & Full-Stack Developer with 3+ years of experience building scalable 
+web applications and real-world systems including School Management Systems, EMR, 
+and Laboratory Information Systems. Specialized in API integrations, workflow 
+automation, and backend system design, with growing expertise in LLM-powered 
+applications, prompt engineering, and AI-driven automation pipelines.
+
+CORE SKILLS
+-----------
+🧠 AI & AUTOMATION
+• LLM API Integration (OpenAI - learning/in progress)
+• Prompt Engineering & Optimization
+• AI Workflow Design (multi-step pipelines)
+• Output Structuring & Validation
+• Automation Systems (Trigger → Process → Output)
+
+💻 BACKEND & API
+• REST API Development & Integration
+• Node.js (Basic), PHP (Core PHP, MySQLi)
+• JSON, Webhooks, API Communication
+
+🌐 FRONTEND
+• React.js, Bootstrap, HTML5, CSS3
+• Responsive UI Development
+
+🗄️ DATABASE
+• MySQL, Database Design, Query Optimization
+
+⚙️ TOOLS
+• Git, GitHub, Postman
+• VS Code, XAMPP
+• (Learning: n8n, OpenAI API)
+
+PROFESSIONAL EXPERIENCE
+----------------------
+Senior Software Developer - Enjema Integrated Software Services
+• Developed School Management System, improving operational efficiency by 40%+
+• Built backend systems and integrated APIs for data management
+• Designed structured workflows for fee tracking, reporting, and processing
+• Optimized database performance, reducing response time by 30%
+
+Senior Software Developer - Enjema Integrated Software Services
+• Developed Laboratory Information Management System (LIMS)
+• Designed automated workflows for lab processes and reporting
+• Integrated system modules for improved efficiency
+
+Junior Developer / Requirements Engineer - Rotex Consultant Ltd
+• Contributed to Electronic Medical Record (EMR) system
+• Gathered requirements and structured system workflows
+• Assisted in backend development and system testing
+
+AI & AUTOMATION PROJECTS
+------------------------
+🚀 AI Content Generation Workflow
+• Built a system using LLM API to generate structured blog content
+• Implemented prompt templates and output formatting
+• Designed multi-step processing pipeline
+
+⚡ AI Workflow Automation System
+• Developed automation pipeline: Input → AI Processing → Output Structuring
+• Implemented prompt chaining and conditional logic
+• Built scalable workflow structure
+
+🧠 AI Outreach Generator (In Progress)
+• System to generate personalized messages using AI
+• Focus on dynamic content generation and scalability
+
+CORE PROJECTS
+------------
+• School Management System - Full academic system with automation
+• Electronic Medical Record System - Patient data and reporting modules
+• Laboratory Information System - Lab tracking and automation system
+
+EDUCATION
+---------
+Diploma in Computer Software Engineering
+Lincoln College, Abuja
+
+CONTACT
+-------
+Phone/WhatsApp: +234 816 459 5290
+Email: abuhafeezmkabir@gmail.com
+`;
+    
+    const blob = new Blob([cvContent], { type: 'application/pdf' });
+    const url = window.URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'Muhammad_Kabir_Adam_AI_Workflow_CV.pdf';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    window.URL.revokeObjectURL(url);
+    
+    alert('📄 CV download started! File: Muhammad_Kabir_Adam_AI_Workflow_CV.pdf');
+  }
+
+  // Add structured data for SEO (JSON-LD)
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhammad Kabir Adam",
+    "jobTitle": "AI Workflow Engineer & API Integration Specialist",
+    "description": "AI Workflow & Full-Stack Developer specializing in API integrations, workflow automation, and LLM-powered systems. Building scalable automation pipelines.",
+    "email": "abuhafeezmkabir@gmail.com",
+    "telephone": "+2348164595290",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Abuja",
+      "addressCountry": "Nigeria"
+    },
+    "knowsAbout": ["AI Workflow Automation", "LLM API Integration", "Prompt Engineering", "REST API Development", "PHP", "Node.js", "React.js", "MySQL", "Webhooks"],
+    "url": "https://muhammadkabiradam.dev",
+    "sameAs": [
+      "https://github.com/abuhafeezmkabir-del/",
+      "https://www.linkedin.com/in/muhammad-kabir-adam-71485425a",
+      "https://x.com/MuhammadK7727"
+    ]
+  };
+  
+  const script = document.createElement('script');
+  script.type = 'application/ld+json';
+  script.text = JSON.stringify(structuredData);
+  document.head.appendChild(script);
+</script>
+</body>
+</html>
